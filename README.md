@@ -1,38 +1,27 @@
 # ECLIPTIC
 
-An autonomous trading desk, built and run in public by DOTs Research.
+ECLIPTIC is a trading terminal, not a single-token bot.
 
-Most AI projects talk about what their stack can do. We're going to prove it the only way that counts: by using it.
+Every token is a universe. Open one and the terminal reads that market and produces signals for it. First the majors: ETH, BTC, SOL. Then any token.
 
-One project. Built entirely with our models and our API. Documented in public, day by day, from day one. No selective demos, no polished highlight reels after the fact. The work itself becomes the evidence.
+No single model decides. A council of five AI seats reads the market, each from a different angle: momentum, liquidity, risk, activity, and a contrarian that argues the other side. Every seat votes and writes its reason, on the record.
 
-We've already shipped the catalog, the gate, the fee loop, and the gateway. Now those pieces stop being infrastructure and start being tools. Same token. Different standard.
+If the five do not all agree, nothing happens. No trade. That is the rule.
 
-The goal is simple and unforgiving: show the world, in the open, what this tech is actually capable of when we hold ourselves to the same constraints we give everyone else.
+And the council does not have the last word. A human sits as the sixth filter, with the final decision: approve, veto, or send it back. Real capital only moves on a signed decision.
 
-## What ECLIPTIC is
+Right now ECLIPTIC is in its build phase. The council is training in paper trading on $DOTs, in public, session by session, while the terminal is assembled around it. Paper, declared as paper.
 
-ECLIPTIC is a council, not a single model with a chart.
+Two sessions held so far. Day 1: four seats voted to stay out, one voted to buy. Day 2: three stayed out, two voted to buy. No agreement either day, so no trade either day. Both sessions are logged in full, disagreements included.
 
-- Five seats, one per model family, each assigned its own signals: order flow, volatility, liquidity, participation, and a contrarian seat whose job is to argue against the room.
-- Every seat votes in writing, with its reason and its confidence, on the same live market data.
-- One hard rule governs the desk: **no trade unless every seat agrees.** A single dissent keeps the desk flat, and the dissent is published, not buried.
-- From Day 2, every approved setup passes a risk layer before any size is set: Monte Carlo simulation first, capped Kelly sizing second.
-- Every session is logged the same day in [`logs/`](logs/): the data, the votes, the decision, the result.
-
-The full rulebook is in [DESK-RULES.md](DESK-RULES.md). It changes only between sessions, and every change is logged as a rule change.
-
-## Paper phase
-
-ECLIPTIC is in a **declared paper phase**. The desk trades on paper: positions, fills and PnL in the record are simulated and are labelled as paper in every log and every post. No real capital is in play, and no result in this repository is a result with real funds.
-
-Nothing here is financial advice. Nothing here is a promise of performance. The record includes losses and disagreements with the same weight as wins, because a record that only shows wins is marketing, not evidence.
+Built in public in three days. Nothing here is financial advice.
 
 ## The build
 
 - **Day 1: the council sits.** First real session on live market data, every vote on record.
 - **Day 2: risk layer and the Universe.** Monte Carlo, Kelly sizing, paper execution, council visible live.
 - **Day 3: the full loop runs on its own.** Public record page: sessions, consensus, trades, results.
+- **After the build: the terminal opens universe by universe.** Majors first (ETH, BTC, SOL), then any token. Signals per universe, council vote per signal, human filter on every decision.
 
 ## The record so far
 
