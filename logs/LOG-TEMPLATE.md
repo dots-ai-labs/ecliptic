@@ -19,4 +19,4 @@
 
 ## Result
 - Outcome:
-- Running record: sessions / trades / wins / losses / paper PnL
+- Running record: sessions / trades / wins / losses / PnL
