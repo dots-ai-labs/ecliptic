@@ -1,0 +1,106 @@
+{
+  "run_at_utc": "2026-12-27 11:54:22 UTC",
+  "chain": "robinhood",
+  "source": "DexScreener public API (token profiles, token boosts, token pairs)",
+  "criteria": {
+    "min_liquidity_usd": 5000.0,
+    "min_volume_24h_usd": 500.0,
+    "min_txns_24h": 20,
+    "complete_pair_data_required": true,
+    "evaluated_on": "deepest pair by USD liquidity"
+  },
+  "discovery_errors": [],
+  "candidates_found": 2,
+  "results": [
+    {
+      "address": "0x91c43b8ad613b530f5694e320dec5670512b822f",
+      "evaluated_at": "2026-12-27 11:54:26 UTC",
+      "training": false,
+      "symbol": "OFFORBIT",
+      "name": "OffOrbit",
+      "pair": "0x291a00cb9a77e4aefe82334871100f7c266e69790d728bf063df184f1c0ba8d9",
+      "dex": "uniswap",
+      "price_usd": "0.000008951",
+      "liquidity_usd": 7126.66,
+      "volume_24h_usd": 16117.1,
+      "buys_24h": 170,
+      "sells_24h": 112,
+      "market_cap": 8952,
+      "pair_created_at": 1798363984000,
+      "url": "https://dexscreener.com/robinhood/0x291a00cb9a77e4aefe82334871100f7c266e69790d728bf063df184f1c0ba8d9",
+      "pass": true,
+      "reason": "passes all criteria",
+      "sources": [
+        "token-profiles/latest"
+      ]
+    },
+    {
+      "address": "0x663afbb8b84bb0e724f1fb264e0abdd168681e18",
+      "evaluated_at": "2026-12-27 11:54:27 UTC",
+      "training": false,
+      "symbol": "MINU",
+      "name": "Machine Inu",
+      "pair": "0xb1fe98ec7c1c63254e417f3019c8682969a80839dbabc750dc7da58396c63861",
+      "dex": "uniswap",
+      "price_usd": "0.00003349",
+      "liquidity_usd": 32706.05,
+      "volume_24h_usd": 185.06,
+      "buys_24h": 14,
+      "sells_24h": 25,
+      "market_cap": 33498,
+      "pair_created_at": 1797523473000,
+      "url": "https://dexscreener.com/robinhood/0xb1fe98ec7c1c63254e417f3019c8682969a80839dbabc750dc7da58396c63861",
+      "pass": false,
+      "reason": "24h volume $185.06 below minimum $500",
+      "sources": [
+        "token-boosts/latest",
+        "token-boosts/top"
+      ]
+    },
+    {
+      "address": "0xB111fbee2fFd9b7F7641E10ca9b16c7d089166ca",
+      "evaluated_at": "2026-12-27 11:54:28 UTC",
+      "training": true,
+      "symbol": "DOTS",
+      "name": "DOTs",
+      "pair": "0xb05476005f0485207f1fc83346978100b1f1a2bd1e39a0d73986e9d3ba2509c6",
+      "dex": "uniswap",
+      "price_usd": "0.00001765",
+      "liquidity_usd": 11091.9,
+      "volume_24h_usd": 2027.35,
+      "buys_24h": 25,
+      "sells_24h": 16,
+      "market_cap": 17497,
+      "pair_created_at": 1797870650000,
+      "url": "https://dexscreener.com/robinhood/0xb05476005f0485207f1fc83346978100b1f1a2bd1e39a0d73986e9d3ba2509c6",
+      "pass": true,
+      "reason": "passes all criteria"
+    }
+  ],
+  "passed": [
+    "0x91c43b8ad613b530f5694e320dec5670512b822f"
+  ],
+  "majors": [
+    {
+      "symbol": "ETH",
+      "price_usd": "1596.26",
+      "change_24h_pct": 1.57,
+      "liquidity_usd": 59293177.12,
+      "chain": "ethereum"
+    },
+    {
+      "symbol": "BTC",
+      "price_usd": "49934.91",
+      "change_24h_pct": 1.01,
+      "liquidity_usd": 37333625.25,
+      "chain": "ethereum"
+    },
+    {
+      "symbol": "SOL",
+      "price_usd": "60.45",
+      "change_24h_pct": 0.72,
+      "liquidity_usd": 15600889.68,
+      "chain": "solana"
+    }
+  ]
+}
