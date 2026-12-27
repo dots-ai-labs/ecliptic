@@ -22,5 +22,5 @@ When a signal cannot be observed from public data for the market under review, t
 
 ## The record
 - Every session is logged the same day: signals, votes, reasons, decision, result.
-- Paper phase is declared as paper in every log and every post.
+- The training phase is declared as training in every log and every post.
 - Losses and disagreements are published with the same weight as wins.

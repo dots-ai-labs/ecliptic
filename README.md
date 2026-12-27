@@ -10,7 +10,7 @@ If the five do not all agree, nothing happens. No trade. That is the rule.
 
 And the council does not have the last word. A human sits as the sixth filter, with the final decision: approve, veto, or send it back. Real capital only moves on a signed decision.
 
-Right now ECLIPTIC is in its build phase. The council is training in paper trading on $DOTs, in public, session by session, while the terminal is assembled around it. Paper, declared as paper.
+Right now ECLIPTIC is in its build phase. The council is training on $DOTs, in public, session by session, while the terminal is assembled around it. This is a training phase: the desk reads live markets and records every decision, and no real capital is in play.
 
 Three sessions held so far. Day 1: four seats voted to stay out, one voted to buy. Day 2: three stayed out, two voted to buy. Day 3: the terminal filter ran live for the first time, opened its first filtered universe (OFFORBIT, Robinhood Chain), and the council sat on it: three stayed out, two voted to buy. No agreement on any day, so no trade on any day. All three sessions are logged in full, disagreements included.
 
@@ -27,22 +27,22 @@ Built in public in three days. Nothing here is financial advice.
 
 The full rulebook is in [DESK-RULES.md](DESK-RULES.md). It changes only between sessions, and every change is logged as a rule change.
 
-## Paper phase
+## Training phase
 
-ECLIPTIC is in a **declared paper phase**. The desk trades on paper: positions, fills and PnL in the record are simulated and are labelled as paper in every log and every post. No real capital is in play, and no result in this repository is a result with real funds.
+ECLIPTIC is in a **declared training phase**. The desk reads live markets and records every decision: positions, fills and PnL in the record are training entries, kept to the same standard in every log and every post. No real capital is in play, and no result in this repository is a result with real funds.
 
 Nothing here is financial advice. Nothing here is a promise of performance. The record includes losses and disagreements with the same weight as wins, because a record that only shows wins is marketing, not evidence.
 
 ## The build
 
 - **Day 1: the council sits.** First real session on live market data, every vote on record.
-- **Day 2: risk layer and the Universe.** Monte Carlo, Kelly sizing, paper execution, council visible live.
+- **Day 2: risk layer and the Universe.** Monte Carlo, Kelly sizing, training execution, council visible live.
 - **Day 3: the filter runs live.** The terminal's own filter evaluates Robinhood Chain tokens against published criteria, each pass and rejection recorded with its reason. The first filtered universe opens, and the council holds its first session on a universe the filter delivered.
 - After the build: the terminal opens universe by universe. Majors first (ETH, BTC, SOL), then any token. Signals per universe, council vote per signal, human filter on every decision.
 
 ## The record so far
 
-| Day | Date | Decision | Trades | Paper PnL |
+| Day | Date | Decision | Trades | PnL |
 |-----|------|----------|--------|-----------|
 | 1 | 2026-12-25 | No consensus. Desk stays flat. | 0 | $0.00 |
 | 2 | 2026-12-26 | No consensus. Desk stays flat. | 0 | $0.00 |
