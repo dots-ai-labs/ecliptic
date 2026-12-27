@@ -1,4 +1,4 @@
-# Day N — YYYY-MM-DD
+# Session · YYYY-MM-DD
 
 ## Session
 - Market window:
