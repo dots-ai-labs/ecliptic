@@ -12,9 +12,9 @@ And the council does not have the last word. A human sits as the sixth filter, w
 
 Right now ECLIPTIC is in its build phase. The council is training on $DOTs, in public, session by session, while the terminal is assembled around it. This is a training phase: the desk reads live markets and records every decision, and no real capital is in play.
 
-Three sessions held so far. Day 1: four seats voted to stay out, one voted to buy. Day 2: three stayed out, two voted to buy. Day 3: the terminal filter ran live for the first time, opened its first filtered universe (OFFORBIT, Robinhood Chain), and the council sat on it: three stayed out, two voted to buy. No agreement on any day, so no trade on any day. All three sessions are logged in full, disagreements included.
+Three sessions held so far. On 2026-12-25, four seats voted to stay out and one voted to buy. On 2026-12-26, three stayed out and two voted to buy. On 2026-12-27, the terminal filter ran live for the first time, opened its first filtered universe (OFFORBIT, Robinhood Chain), and the council sat on it: three stayed out, two voted to buy. No agreement in any session, so no trade in any session. All three sessions are logged in full, disagreements included.
 
-Built in public in three days. Nothing here is financial advice.
+Built in public, session by session. Nothing here is financial advice.
 
 ## How the council works
 
@@ -35,17 +35,17 @@ Nothing here is financial advice. Nothing here is a promise of performance. The 
 
 ## The build
 
-- **Day 1: the council sits.** First real session on live market data, every vote on record.
-- **Day 2: risk layer and the Universe.** Monte Carlo, Kelly sizing, training execution, council visible live.
-- **Day 3: the filter runs live.** The terminal's own filter evaluates Robinhood Chain tokens against published criteria, each pass and rejection recorded with its reason. The first filtered universe opens, and the council holds its first session on a universe the filter delivered.
+- **2026-12-25: the council sits.** First real session on live market data, every vote on record.
+- **2026-12-26: risk layer and the Universe.** Monte Carlo, Kelly sizing, training execution, council visible live.
+- **2026-12-27: the filter runs live.** The terminal's own filter evaluates Robinhood Chain tokens against published criteria, each pass and rejection recorded with its reason. The first filtered universe opens, and the council holds its first session on a universe the filter delivered.
 - After the build: the terminal opens universe by universe. Majors first (ETH, BTC, SOL), then any token. Signals per universe, council vote per signal, human filter on every decision.
 
 ## The record so far
 
-| Day | Date | Decision | Trades | PnL |
-|-----|------|----------|--------|-----------|
-| 1 | 2026-12-25 | No consensus. Desk stays flat. | 0 | $0.00 |
-| 2 | 2026-12-26 | No consensus. Desk stays flat. | 0 | $0.00 |
-| 3 | 2026-12-27 | Filter live: first filtered universe (OFFORBIT). No consensus. Desk stays flat. | 0 | $0.00 |
+| Date | Decision | Trades | PnL |
+|------|----------|--------|-----------|
+| 2026-12-25 | No consensus. Desk stays flat. | 0 | $0.00 |
+| 2026-12-26 | No consensus. Desk stays flat. | 0 | $0.00 |
+| 2026-12-27 | Filter live: first filtered universe (OFFORBIT). No consensus. Desk stays flat. | 0 | $0.00 |
 
-Session logs: [`logs/2026-12-25-day-1.md`](logs/2026-12-25-day-1.md) · [`logs/2026-12-26-day-2.md`](logs/2026-12-26-day-2.md) · [`logs/2026-12-27-day-3.md`](logs/2026-12-27-day-3.md) · [`logs/filter-2026-12-27.json`](logs/filter-2026-12-27.json)
+Session logs: [`logs/2026-12-25.md`](logs/2026-12-25.md) · [`logs/2026-12-26.md`](logs/2026-12-26.md) · [`logs/2026-12-27.md`](logs/2026-12-27.md) · [`logs/filter-2026-12-27.json`](logs/filter-2026-12-27.json)
